@@ -12,11 +12,11 @@ Computational analysis and figure-generation pipeline for \*\*Pilot 2\*\* (human
 
 > (\\\*Co-first authors; †Co-senior authors)
 
-
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24941781.svg)](https://doi.org/10.5281/zenodo.24941781)
 
 \- \*\*Lab:\*\* Zeltner Lab, Center for Molecular Medicine, University of Georgia
 
-\- \*\*Pilot 2 Code Archive (Zenodo DOI):\*\* `\[Insert Zenodo DOI]`
+\- **Pilot 2 Code Archive (Zenodo DOI):** https://doi.org/10.5281/zenodo.24941781
 
 \- \*\*Pilot 1 \& Opentrons Flex Protocols Repository:\*\* `\[Insert CELL Labs GitHub URL]` (Zenodo DOI: `\[Insert CELL Labs Zenodo DOI]`)
 
@@ -276,7 +276,7 @@ Run all scripts sequentially from the repository root directory:
 
 If you use these scripts or datasets, please cite:
 
-
+Code archive: [https://doi.org/10.5281/zenodo.24941781](https://doi.org/10.5281/zenodo.24941781)
 
 > Gale, L.A., Bowen, C.A., Dalal, B., James, C., Art, J., Samidurai, M., Kanthasamy, A., Zeltner, N., Lewis, N.E., and Hsieh, C.-L. (2026). A semi-automated workflow for multiplexed single-nucleus RNA-seq. \*Cell Reports Methods\* (in review).
 
